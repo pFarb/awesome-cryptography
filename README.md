@@ -118,7 +118,8 @@ A curated list of cryptography resources and links.
 - [cryptomator](https://github.com/cryptomator/cryptomator) - Multi-platform transparent client-side encryption of your files in the cloud.
 - [gpg](https://www.gnupg.org/) - Complete and free implementation of the OpenPGP standard. It allows to encrypt and sign your data and communication, features a versatile key management system. GnuPG is a command line tool with features for easy integration with other applications.
 - [ironssh](https://ironcorelabs.com/products/ironsftp) - End-to-end encrypt transferred files using sftp/scp and selectively share with others. Automatic key management works with any SSH server. Encrypted files are gpg compatible.
-- [Nipe](https://github.com/GouveaHeitor/nipe) - Nipe is a script to make Tor Network your default gateway. 
+- [Nipe](https://github.com/GouveaHeitor/nipe) - Nipe is a script to make Tor Network your default gateway.
+- [SAFE](https://github.com/grittygrease/safe) - Sealed, Algorithm-Flexible Envelope. Modern file encryption with post-quantum support (ML-KEM-768), multi-recipient, two-factor auth, random-access editing, and browser-based encryption at [thesafe.dev](https://thesafe.dev). Four implementations: Go, Rust, TypeScript, Python. 
 
 ### Plugins
 
